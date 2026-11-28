@@ -1,0 +1,4 @@
+Contact: mailto:kazi.hossain@outlook.com
+Expires: 2045-05-28T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://kazi3000.github.io/.well-known/security.txt
