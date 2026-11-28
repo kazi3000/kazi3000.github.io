@@ -55,7 +55,7 @@ Deloitte client engagements:
 - Developed a reseller customer portal for a distributed ERP platform covering areas such as sales, inventory, accounting, distribution, HR, and manufacturing.
 - Built Java/J2EE web applications using a three-tier architecture and developed a custom tag library.
 
-Project engagements:
+MGH client engagements:
 
 - **myshipment.com — Web Application Developer** | January 2006–September 2008
   - Developed and maintained a Java/J2EE container-tracking application with management information reporting.
